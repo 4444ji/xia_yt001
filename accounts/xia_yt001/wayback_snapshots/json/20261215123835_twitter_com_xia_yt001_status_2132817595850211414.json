@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1944353729039478784",
+    "conversation_id": "2132817595850211414",
+    "created_at": "2026-12-15T12:38:35.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T13:38:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132817595850211414"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/autumnpear_110…",
+          "end": 49,
+          "expanded_url": "https://twitter.com/autumnpear_1103/status/2132271429081350369",
+          "start": 26,
+          "url": "https://t.co/YmiAq0xcAs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132817595850211414",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132271429081350369",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "老天爷你为什么不给我一个天生的女孩子身体😭👊🏻👊🏻 https://t.co/YmiAq0xcAs"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1944353729039478784",
+        "conversation_id": "2132817595850211414",
+        "created_at": "2026-12-15T12:38:35.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T13:38:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132817595850211414"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/autumnpear_110…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/autumnpear_1103/status/2132271429081350369",
+              "start": 26,
+              "url": "https://t.co/YmiAq0xcAs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132817595850211414",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132271429081350369",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "老天爷你为什么不给我一个天生的女孩子身体😭👊🏻👊🏻 https://t.co/YmiAq0xcAs"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2128145497806589952",
+        "conversation_id": "2132271429081350369",
+        "created_at": "2026-12-14T00:28:19.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T01:28:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132271429081350369"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/psychotics1231…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/psychotics1231/status/2132239122979074099",
+              "start": 26,
+              "url": "https://t.co/h2jqjTQQ2t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132271429081350369",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1558,
+          "like_count": 39,
+          "quote_count": 5,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132239122979074099",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "老天爷你为什么不给我一个天生的女孩子身体😭👊🏻👊🏻 https://t.co/h2jqjTQQ2t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-13T11:11:40.000Z",
+        "description": "",
+        "id": "1944353729039478784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132817595850211414",
+        "name": "夏yt",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1944354035349454848/NXteD0OF_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 32,
+          "like_count": 132,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 71
+        },
+        "url": "",
+        "username": "xia_yt001",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-02T15:17:34.000Z",
+        "description": "一只想变可爱的梨nya～\n生产日期2008.7.27/🍥since26.11.03/無证含糖中/180cm/62kg/家暴党/天残党/非年龄党/好想RLE.../不zc不od(真的吗)/负能警告⚠/爱玩舟和ba/同类私信互fo喵🥰（极度讨厌jz和🚬）\n最好的姐姐:@Sylvielove2022 @Suizmou",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 132,
+                "username": "Sylvielove2022"
+              },
+              {
+                "end": 156,
+                "start": 148,
+                "username": "Suizmou"
+              }
+            ]
+          }
+        },
+        "id": "2128145497806589952",
+        "is_identity_verified": false,
+        "location": "蔚蓝蜜糖的幻想乡☆",
+        "most_recent_tweet_id": "2132790061804495161",
+        "name": "autumn🍐🍥⁧🏳️‍⚧️",
+        "pinned_tweet_id": "2132003578055217593",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2128145497806589952/1796225066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132139033065381888/_X5rDMTI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 654,
+          "following_count": 588,
+          "like_count": 878,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 459
+        },
+        "url": "",
+        "username": "autumnpear_1103",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
